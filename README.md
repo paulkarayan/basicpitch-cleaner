@@ -5,6 +5,12 @@ Cleans up MIDI files produced by ML audio-to-MIDI tools like
 spurious high/low notes and unbalanced note-on/off pairs that confuse
 DAWs and MIDI players.
 
+Example:
+<img width="1097" height="493" alt="image" src="https://github.com/user-attachments/assets/8c418570-4857-4f65-b3f3-accdf534d915" />
+
+<img width="1254" height="525" alt="image" src="https://github.com/user-attachments/assets/24e8463b-3267-42c0-9b77-1be8263e9be2" />
+
+
 ## What it fixes
 
 - **Spurious high/low notes** — auto-detected by finding the widest gap in the
